@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" role="img" aria-labelledby="t d">
+<title id="t">Imaginative illustrated learning clubhouse</title><desc id="d">An original cartoon clubhouse with a sunflower-yellow roof, coral door, blue slide, colorful stars, and happy greenery, not a photograph or depiction of the child care facility.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#B4DFD7"/><stop offset="1" stop-color="#E8F4E4"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#FFE38B"/><stop offset="1" stop-color="#F8BE5B"/></linearGradient>
+ <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="3" cy="5" r="2" fill="#265048" opacity=".14"/></pattern>
+</defs>
+<rect width="960" height="740" rx="56" fill="#EAF7E9"/>
+<path d="M0 540Q180 435 341 512T670 510T960 497V740H0Z" fill="#C4DCA8"/>
+<path d="M0 622Q200 535 460 618T960 588V740H0Z" fill="#8CBBA0"/>
+<circle cx="798" cy="120" r="65" fill="url(#sun)" stroke="#283D4A" stroke-width="8"/>
+<g stroke="#283D4A" stroke-width="8" stroke-linecap="round"><path d="M797 23v-17M798 231v17M691 119h-18M923 119h18M720 42l-13-13M888 200l12 12M875 37l15-14M717 199l-13 14"/></g>
+<path d="M93 122q-42-34-64 10-36 9-20 46h193q28-44-23-56-31-57-86 0Z" fill="#fffaf0" stroke="#283D4A" stroke-width="7" stroke-linejoin="round"/>
+<path d="M453 89q-30-25-53 9-30 4-20 38h144q22-36-18-44-20-39-53-3Z" fill="#fffaf0" stroke="#283D4A" stroke-width="7"/>
+<g fill="#F6CD75" stroke="#283D4A" stroke-width="6" stroke-linejoin="round"><path d="m295 96 8 18 20 1-15 13 5 20-18-11-17 11 4-20-15-13 20-1Z"/><path d="m628 154 6 14 15 1-12 10 3 14-12-8-12 8 3-14-12-10 15-1Z"/></g>
+<!-- tree -->
+<path d="M132 585V311" fill="none" stroke="#745239" stroke-width="31" stroke-linecap="round"/>
+<path d="M132 397 88 351M132 367l41-40" stroke="#745239" stroke-width="17" stroke-linecap="round"/>
+<g fill="#75B58C" stroke="#283D4A" stroke-width="7"><circle cx="91" cy="293" r="67"/><circle cx="165" cy="268" r="79"/><circle cx="217" cy="335" r="58"/><circle cx="84" cy="370" r="52"/></g>
+<g fill="#F9C86A"><circle cx="118" cy="276" r="13"/><circle cx="196" cy="308" r="11"/><circle cx="88" cy="362" r="9"/></g>
+<!-- house shadow -->
+<ellipse cx="496" cy="641" rx="289" ry="37" fill="#3E685D" opacity=".15"/>
+<!-- tall club house supports -->
+<path d="M261 567v69M694 567v69" stroke="#283D4A" stroke-width="23" stroke-linecap="round"/>
+<!-- building -->
+<path d="M278 310H693V596H278Z" fill="#EE846C" stroke="#283D4A" stroke-width="10" stroke-linejoin="round"/>
+<path d="M255 350h461" stroke="#CB5E55" stroke-width="12"/>
+<path d="M260 436h447" stroke="#F8AF85" stroke-width="11" opacity=".65"/>
+<path d="M259 524h449" stroke="#F8AF85" stroke-width="11" opacity=".65"/>
+<!-- sign above roof -->
+<path d="M451 251v-66" stroke="#283D4A" stroke-width="8"/><path d="M451 191q74-46 126-10l-40 36 40 23q-72-22-126 8Z" fill="#8D9BDB" stroke="#283D4A" stroke-width="7" stroke-linejoin="round"/>
+<!-- roof -->
+<path d="M219 330 470 175q22-13 45 0l255 155-26 44-251-144-247 146Z" fill="#F7C35D" stroke="#283D4A" stroke-width="11" stroke-linejoin="round"/>
+<path d="m273 326 213-128 227 128" stroke="#FFF1BE" stroke-width="18" fill="none" stroke-linecap="round"/>
+<!-- windows -->
+<path d="M326 404q0-34 32-34h59q31 0 31 34v83H326Z" fill="#C7E5F3" stroke="#283D4A" stroke-width="9"/><path d="M386 378v107M328 436h117" stroke="#283D4A" stroke-width="7"/>
+<path d="M552 404q0-34 32-34h58q31 0 31 34v83H552Z" fill="#C7E5F3" stroke="#283D4A" stroke-width="9"/><path d="M611 378v107M556 436h115" stroke="#283D4A" stroke-width="7"/>
+<!-- door -->
+<path d="M447 597V515q0-42 45-42t45 42v82Z" fill="#314963" stroke="#283D4A" stroke-width="10"/><circle cx="517" cy="552" r="6" fill="#FFD16B"/>
+<!-- ladder left -->
+<path d="M317 597 267 678M383 597 429 678" stroke="#283D4A" stroke-width="11" stroke-linecap="round"/><path d="M299 624h104M284 651h136" stroke="#F7C35D" stroke-width="10" stroke-linecap="round"/>
+<!-- slide -->
+<path d="M695 523q96-8 101 61 7 35 75 62l-26 35q-99-33-113-85-5-18-40-16Z" fill="#89CBE4" stroke="#283D4A" stroke-width="10" stroke-linejoin="round"/>
+<path d="M699 532q102 6 107 72" fill="none" stroke="#DFF4FF" stroke-width="13" stroke-linecap="round"/>
+<!-- foreground meadow and flowers -->
+<path d="M0 685q140-51 275-2t259 8 240-11 186-4v64H0Z" fill="#7EAE79"/>
+<g stroke="#283D4A" stroke-width="5" stroke-linecap="round"><path d="M198 688v-34M624 707v-34M855 690v-35"/></g>
+<g fill="#FFCB72" stroke="#283D4A" stroke-width="4"><circle cx="198" cy="649" r="13"/><circle cx="624" cy="669" r="13"/><circle cx="855" cy="648" r="13"/></g>
+<g fill="#F6F2DD"><circle cx="198" cy="635" r="8"/><circle cx="183" cy="650" r="8"/><circle cx="213" cy="650" r="8"/><circle cx="198" cy="665" r="8"/><circle cx="624" cy="655" r="8"/><circle cx="609" cy="669" r="8"/><circle cx="639" cy="669" r="8"/><circle cx="624" cy="684" r="8"/></g>
+<g stroke="#283D4A" stroke-width="5" fill="none"><path d="M32 702q5-24 19-22M57 705q-6-24-20-24M915 712q8-23 20-25M931 710q-10-17-21-18"/></g>
+</svg>
